@@ -1,0 +1,6 @@
+# Allow crawlers to read all pages' development-stage noindex directives.
+# This is not access control; remove noindex only after publication review.
+User-agent: *
+Disallow:
+
+Sitemap: https://rakennusimmonen.fi/sitemap.xml

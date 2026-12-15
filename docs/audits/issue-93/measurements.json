@@ -1,0 +1,2310 @@
+{
+	"before": [
+		{
+			"capture": "referenssit-3440",
+			"text": "REFERENSSIT",
+			"contrast": 16.305,
+			"pixel": [1042, 424],
+			"bg": [19, 19, 17],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-3440",
+			"text": "Referenssit",
+			"contrast": 9.261,
+			"pixel": [1070, 489],
+			"bg": [62, 63, 63],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-3440",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 9.261,
+			"pixel": [1211, 567],
+			"bg": [63, 63, 60],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-3440",
+			"text": "PALVELUT",
+			"contrast": 12.132,
+			"pixel": [1084, 403],
+			"bg": [37, 47, 41],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-3440",
+			"text": "Rakennuspalvelut",
+			"contrast": 9.964,
+			"pixel": [1513, 460],
+			"bg": [68, 55, 55],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-3440",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 7.319,
+			"pixel": [1559, 550],
+			"bg": [84, 76, 76],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-3440",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.451,
+			"pixel": [1118, 407],
+			"bg": [112, 111, 97],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-3440",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 7.78,
+			"pixel": [1230, 564],
+			"bg": [94, 68, 59],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-2560",
+			"text": "REFERENSSIT",
+			"contrast": 16.305,
+			"pixel": [602, 424],
+			"bg": [19, 19, 17],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-2560",
+			"text": "Referenssit",
+			"contrast": 9.261,
+			"pixel": [630, 489],
+			"bg": [62, 63, 63],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-2560",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 9.261,
+			"pixel": [771, 567],
+			"bg": [63, 63, 60],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-2560",
+			"text": "PALVELUT",
+			"contrast": 12.132,
+			"pixel": [644, 403],
+			"bg": [37, 47, 41],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-2560",
+			"text": "Rakennuspalvelut",
+			"contrast": 9.954,
+			"pixel": [1073, 460],
+			"bg": [68, 55, 56],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-2560",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 7.319,
+			"pixel": [1119, 550],
+			"bg": [84, 76, 76],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-2560",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.451,
+			"pixel": [678, 407],
+			"bg": [112, 111, 97],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-2560",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 7.78,
+			"pixel": [790, 564],
+			"bg": [94, 68, 59],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1920",
+			"text": "REFERENSSIT",
+			"contrast": 14.562,
+			"pixel": [333, 346],
+			"bg": [28, 31, 30],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1920",
+			"text": "Referenssit",
+			"contrast": 9.272,
+			"pixel": [445, 408],
+			"bg": [62, 63, 62],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1920",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 9.231,
+			"pixel": [532, 493],
+			"bg": [63, 63, 63],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1920",
+			"text": "PALVELUT",
+			"contrast": 14.776,
+			"pixel": [342, 321],
+			"bg": [25, 30, 30],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1920",
+			"text": "Rakennuspalvelut",
+			"contrast": 10.041,
+			"pixel": [770, 391],
+			"bg": [66, 55, 55],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1920",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 8.573,
+			"pixel": [625, 468],
+			"bg": [71, 67, 65],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1920",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.654,
+			"pixel": [476, 374],
+			"bg": [111, 107, 98],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1920",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.152,
+			"pixel": [438, 565],
+			"bg": [56, 75, 68],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1440",
+			"text": "REFERENSSIT",
+			"contrast": 13.678,
+			"pixel": [77, 264],
+			"bg": [34, 36, 36],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1440",
+			"text": "Referenssit",
+			"contrast": 9.272,
+			"pixel": [333, 328],
+			"bg": [62, 63, 62],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1440",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 13.058,
+			"pixel": [204, 408],
+			"bg": [38, 41, 20],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1440",
+			"text": "PALVELUT",
+			"contrast": 12.792,
+			"pixel": [78, 239],
+			"bg": [38, 41, 46],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1440",
+			"text": "Rakennuspalvelut",
+			"contrast": 10.297,
+			"pixel": [504, 287],
+			"bg": [54, 56, 60],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1440",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 7.561,
+			"pixel": [586, 393],
+			"bg": [75, 76, 75],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1440",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.836,
+			"pixel": [297, 394],
+			"bg": [106, 105, 97],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1440",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.154,
+			"pixel": [427, 558],
+			"bg": [82, 68, 63],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1025",
+			"text": "REFERENSSIT",
+			"contrast": 15.131,
+			"pixel": [117, 198],
+			"bg": [27, 27, 24],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1025",
+			"text": "Referenssit",
+			"contrast": 11.724,
+			"pixel": [247, 257],
+			"bg": [47, 47, 48],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1025",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 10.659,
+			"pixel": [292, 329],
+			"bg": [52, 54, 54],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1025",
+			"text": "PALVELUT",
+			"contrast": 15.779,
+			"pixel": [66, 173],
+			"bg": [22, 22, 29],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1025",
+			"text": "Rakennuspalvelut",
+			"contrast": 7.305,
+			"pixel": [484, 237],
+			"bg": [94, 73, 71],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1025",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.674,
+			"pixel": [563, 312],
+			"bg": [117, 89, 57],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1025",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 5.155,
+			"pixel": [162, 354],
+			"bg": [102, 101, 89],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1025",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 9.439,
+			"pixel": [222, 458],
+			"bg": [78, 57, 47],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1024",
+			"text": "REFERENSSIT",
+			"contrast": 15.164,
+			"pixel": [117, 198],
+			"bg": [26, 27, 24],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1024",
+			"text": "Referenssit",
+			"contrast": 11.569,
+			"pixel": [247, 257],
+			"bg": [48, 48, 48],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1024",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 11.273,
+			"pixel": [292, 328],
+			"bg": [49, 50, 50],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1024",
+			"text": "PALVELUT",
+			"contrast": 15.779,
+			"pixel": [66, 173],
+			"bg": [22, 22, 29],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1024",
+			"text": "Rakennuspalvelut",
+			"contrast": 7.818,
+			"pixel": [483, 237],
+			"bg": [89, 69, 66],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1024",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.558,
+			"pixel": [563, 312],
+			"bg": [117, 91, 57],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1024",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 5.234,
+			"pixel": [162, 354],
+			"bg": [101, 100, 88],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1024",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.7,
+			"pixel": [390, 462],
+			"bg": [63, 67, 75],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1023",
+			"text": "REFERENSSIT",
+			"contrast": 12.382,
+			"pixel": [119, 182],
+			"bg": [42, 44, 38],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1023",
+			"text": "Referenssit",
+			"contrast": 4.9,
+			"pixel": [236, 247],
+			"bg": [103, 104, 104],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1023",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 8.002,
+			"pixel": [226, 317],
+			"bg": [69, 75, 47],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1023",
+			"text": "PALVELUT",
+			"contrast": 10.033,
+			"pixel": [36, 158],
+			"bg": [58, 57, 62],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1023",
+			"text": "Rakennuspalvelut",
+			"contrast": 3.777,
+			"pixel": [514, 218],
+			"bg": [117, 122, 132],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1023",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 4.088,
+			"pixel": [382, 303],
+			"bg": [114, 117, 114],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-1023",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.298,
+			"pixel": [160, 332],
+			"bg": [131, 133, 118],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1023",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 6.701,
+			"pixel": [66, 501],
+			"bg": [71, 87, 80],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-900",
+			"text": "REFERENSSIT",
+			"contrast": 12.858,
+			"pixel": [66, 165],
+			"bg": [40, 41, 35],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-900",
+			"text": "Referenssit",
+			"contrast": 4.9,
+			"pixel": [206, 226],
+			"bg": [103, 104, 104],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-900",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 9.339,
+			"pixel": [245, 292],
+			"bg": [59, 63, 64],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-900",
+			"text": "PALVELUT",
+			"contrast": 7.629,
+			"pixel": [44, 146],
+			"bg": [70, 76, 81],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-900",
+			"text": "Rakennuspalvelut",
+			"contrast": 4.049,
+			"pixel": [453, 196],
+			"bg": [108, 118, 129],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-900",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 4.006,
+			"pixel": [498, 286],
+			"bg": [109, 119, 127],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-900",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.351,
+			"pixel": [102, 329],
+			"bg": [131, 131, 122],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-900",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 7.581,
+			"pixel": [360, 499],
+			"bg": [60, 80, 70],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-768",
+			"text": "REFERENSSIT",
+			"contrast": 13.541,
+			"pixel": [88, 146],
+			"bg": [36, 37, 31],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-768",
+			"text": "Referenssit",
+			"contrast": 7.366,
+			"pixel": [128, 187],
+			"bg": [75, 78, 78],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-768",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 7.746,
+			"pixel": [162, 266],
+			"bg": [72, 77, 46],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-768",
+			"text": "PALVELUT",
+			"contrast": 8.799,
+			"pixel": [34, 122],
+			"bg": [66, 66, 67],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-768",
+			"text": "Rakennuspalvelut",
+			"contrast": 4.514,
+			"pixel": [394, 181],
+			"bg": [133, 103, 88],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-768",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 3.523,
+			"pixel": [423, 254],
+			"bg": [120, 128, 133],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-768",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.252,
+			"pixel": [415, 370],
+			"bg": [135, 133, 121],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-768",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 6.751,
+			"pixel": [385, 497],
+			"bg": [78, 82, 103],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-641",
+			"text": "REFERENSSIT",
+			"contrast": 14.328,
+			"pixel": [119, 126],
+			"bg": [32, 32, 28],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-641",
+			"text": "Referenssit",
+			"contrast": 7.577,
+			"pixel": [101, 169],
+			"bg": [74, 76, 76],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-641",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 6.989,
+			"pixel": [245, 246],
+			"bg": [80, 81, 80],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-641",
+			"text": "PALVELUT",
+			"contrast": 9.54,
+			"pixel": [38, 106],
+			"bg": [67, 59, 60],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-641",
+			"text": "Rakennuspalvelut",
+			"contrast": 3.815,
+			"pixel": [322, 148],
+			"bg": [113, 122, 133],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-641",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 3.529,
+			"pixel": [355, 239],
+			"bg": [116, 129, 132],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-641",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.415,
+			"pixel": [371, 358],
+			"bg": [130, 130, 115],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-641",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 6.174,
+			"pixel": [75, 498],
+			"bg": [97, 87, 78],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-640",
+			"text": "REFERENSSIT",
+			"contrast": 14.328,
+			"pixel": [119, 126],
+			"bg": [32, 32, 28],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-640",
+			"text": "Referenssit",
+			"contrast": 7.698,
+			"pixel": [101, 170],
+			"bg": [73, 75, 75],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-640",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 7.004,
+			"pixel": [245, 246],
+			"bg": [79, 81, 81],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-640",
+			"text": "PALVELUT",
+			"contrast": 9.439,
+			"pixel": [38, 106],
+			"bg": [67, 60, 60],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-640",
+			"text": "Rakennuspalvelut",
+			"contrast": 4.064,
+			"pixel": [357, 147],
+			"bg": [129, 115, 89],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-640",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 3.928,
+			"pixel": [355, 239],
+			"bg": [109, 121, 126],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-640",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.442,
+			"pixel": [371, 358],
+			"bg": [131, 129, 114],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-640",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 5.736,
+			"pixel": [75, 498],
+			"bg": [101, 92, 83],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-639",
+			"text": "REFERENSSIT",
+			"contrast": 13.859,
+			"pixel": [25, 250],
+			"bg": [34, 35, 31],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-639",
+			"text": "Referenssit",
+			"contrast": 10.077,
+			"pixel": [90, 291],
+			"bg": [55, 58, 57],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-639",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 5.542,
+			"pixel": [172, 360],
+			"bg": [95, 96, 94],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-639",
+			"text": "PALVELUT",
+			"contrast": 12.118,
+			"pixel": [25, 233],
+			"bg": [36, 46, 54],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-639",
+			"text": "Rakennuspalvelut",
+			"contrast": 3.558,
+			"pixel": [322, 261],
+			"bg": [120, 127, 133],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-639",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 4.199,
+			"pixel": [225, 364],
+			"bg": [114, 115, 108],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-639",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.362,
+			"pixel": [40, 419],
+			"bg": [137, 129, 120],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-639",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.924,
+			"pixel": [34, 576],
+			"bg": [69, 64, 65],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-600",
+			"text": "REFERENSSIT",
+			"contrast": 14.171,
+			"pixel": [22, 233],
+			"bg": [33, 33, 28],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-600",
+			"text": "Referenssit",
+			"contrast": 10.512,
+			"pixel": [88, 279],
+			"bg": [53, 55, 54],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-600",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 5.248,
+			"pixel": [185, 345],
+			"bg": [97, 100, 98],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-600",
+			"text": "PALVELUT",
+			"contrast": 10.728,
+			"pixel": [43, 225],
+			"bg": [46, 55, 54],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-600",
+			"text": "Rakennuspalvelut",
+			"contrast": 3.693,
+			"pixel": [351, 264],
+			"bg": [142, 119, 103],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-600",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 3.593,
+			"pixel": [260, 333],
+			"bg": [126, 126, 116],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-600",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.408,
+			"pixel": [22, 355],
+			"bg": [131, 130, 114],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-600",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 13.991,
+			"pixel": [22, 537],
+			"bg": [36, 33, 34],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-480",
+			"text": "REFERENSSIT",
+			"contrast": 14.468,
+			"pixel": [93, 194],
+			"bg": [32, 31, 26],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-480",
+			"text": "Referenssit",
+			"contrast": 11.025,
+			"pixel": [70, 236],
+			"bg": [49, 52, 51],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-480",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 5.055,
+			"pixel": [165, 298],
+			"bg": [101, 102, 101],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-480",
+			"text": "PALVELUT",
+			"contrast": 11.059,
+			"pixel": [47, 175],
+			"bg": [46, 52, 56],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-480",
+			"text": "Rakennuspalvelut",
+			"contrast": 2.778,
+			"pixel": [334, 207],
+			"bg": [135, 148, 137],
+			"threshold": 3,
+			"pass_": false
+		},
+		{
+			"capture": "palvelut-480",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 3.739,
+			"pixel": [202, 283],
+			"bg": [123, 123, 115],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-480",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.59,
+			"pixel": [219, 270],
+			"bg": [126, 125, 127],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-480",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 7.418,
+			"pixel": [287, 414],
+			"bg": [73, 75, 102],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-390",
+			"text": "REFERENSSIT",
+			"contrast": 14.559,
+			"pixel": [85, 164],
+			"bg": [30, 31, 24],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-390",
+			"text": "Referenssit",
+			"contrast": 11.197,
+			"pixel": [179, 198],
+			"bg": [50, 51, 43],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-390",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 4.622,
+			"pixel": [140, 260],
+			"bg": [107, 108, 107],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-390",
+			"text": "PALVELUT",
+			"contrast": 9.844,
+			"pixel": [60, 145],
+			"bg": [48, 62, 55],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-390",
+			"text": "Rakennuspalvelut",
+			"contrast": 2.703,
+			"pixel": [269, 190],
+			"bg": [140, 149, 143],
+			"threshold": 3,
+			"pass_": false
+		},
+		{
+			"capture": "palvelut-390",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 3.754,
+			"pixel": [164, 242],
+			"bg": [122, 123, 114],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-390",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.366,
+			"pixel": [181, 260],
+			"bg": [131, 131, 117],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-390",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 4.798,
+			"pixel": [175, 334],
+			"bg": [120, 102, 87],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-320",
+			"text": "REFERENSSIT",
+			"contrast": 5.12,
+			"pixel": [86, 131],
+			"bg": [101, 101, 99],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-320",
+			"text": "Referenssit",
+			"contrast": 11.187,
+			"pixel": [147, 174],
+			"bg": [50, 51, 44],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-320",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 4.617,
+			"pixel": [110, 226],
+			"bg": [107, 108, 108],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-320",
+			"text": "PALVELUT",
+			"contrast": 8.484,
+			"pixel": [76, 128],
+			"bg": [65, 69, 72],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-320",
+			"text": "Rakennuspalvelut",
+			"contrast": 2.784,
+			"pixel": [224, 162],
+			"bg": [136, 147, 142],
+			"threshold": 3,
+			"pass_": false
+		},
+		{
+			"capture": "palvelut-320",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 2.621,
+			"pixel": [272, 221],
+			"bg": [149, 149, 151],
+			"threshold": 4.5,
+			"pass_": false
+		},
+		{
+			"capture": "home-320",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.342,
+			"pixel": [151, 248],
+			"bg": [134, 131, 115],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-320",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 4.202,
+			"pixel": [151, 334],
+			"bg": [126, 112, 98],
+			"threshold": 4.5,
+			"pass_": false
+		}
+	],
+	"after": [
+		{
+			"capture": "referenssit-3440",
+			"text": "REFERENSSIT",
+			"contrast": 16.305,
+			"pixel": [1042, 424],
+			"bg": [19, 19, 17],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-3440",
+			"text": "Referenssit",
+			"contrast": 9.261,
+			"pixel": [1070, 489],
+			"bg": [62, 63, 63],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-3440",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 9.261,
+			"pixel": [1211, 567],
+			"bg": [63, 63, 60],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-3440",
+			"text": "PALVELUT",
+			"contrast": 12.132,
+			"pixel": [1084, 403],
+			"bg": [37, 47, 41],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-3440",
+			"text": "Rakennuspalvelut",
+			"contrast": 9.964,
+			"pixel": [1513, 460],
+			"bg": [68, 55, 55],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-3440",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 7.319,
+			"pixel": [1559, 550],
+			"bg": [84, 76, 76],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-3440",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.451,
+			"pixel": [1118, 407],
+			"bg": [112, 111, 97],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-3440",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 7.78,
+			"pixel": [1230, 564],
+			"bg": [94, 68, 59],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-2560",
+			"text": "REFERENSSIT",
+			"contrast": 16.305,
+			"pixel": [602, 424],
+			"bg": [19, 19, 17],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-2560",
+			"text": "Referenssit",
+			"contrast": 9.261,
+			"pixel": [630, 489],
+			"bg": [62, 63, 63],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-2560",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 9.261,
+			"pixel": [771, 567],
+			"bg": [63, 63, 60],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-2560",
+			"text": "PALVELUT",
+			"contrast": 12.132,
+			"pixel": [644, 403],
+			"bg": [37, 47, 41],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-2560",
+			"text": "Rakennuspalvelut",
+			"contrast": 9.954,
+			"pixel": [1073, 460],
+			"bg": [68, 55, 56],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-2560",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 7.319,
+			"pixel": [1119, 550],
+			"bg": [84, 76, 76],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-2560",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.451,
+			"pixel": [678, 407],
+			"bg": [112, 111, 97],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-2560",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 7.78,
+			"pixel": [790, 564],
+			"bg": [94, 68, 59],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1920",
+			"text": "REFERENSSIT",
+			"contrast": 14.562,
+			"pixel": [333, 346],
+			"bg": [28, 31, 30],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1920",
+			"text": "Referenssit",
+			"contrast": 9.272,
+			"pixel": [445, 408],
+			"bg": [62, 63, 62],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1920",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 9.231,
+			"pixel": [532, 493],
+			"bg": [63, 63, 63],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1920",
+			"text": "PALVELUT",
+			"contrast": 14.776,
+			"pixel": [342, 321],
+			"bg": [25, 30, 30],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1920",
+			"text": "Rakennuspalvelut",
+			"contrast": 10.041,
+			"pixel": [770, 391],
+			"bg": [66, 55, 55],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1920",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 8.573,
+			"pixel": [625, 468],
+			"bg": [71, 67, 65],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1920",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.654,
+			"pixel": [476, 374],
+			"bg": [111, 107, 98],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1920",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.152,
+			"pixel": [438, 565],
+			"bg": [56, 75, 68],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1440",
+			"text": "REFERENSSIT",
+			"contrast": 13.678,
+			"pixel": [77, 264],
+			"bg": [34, 36, 36],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1440",
+			"text": "Referenssit",
+			"contrast": 9.272,
+			"pixel": [333, 328],
+			"bg": [62, 63, 62],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1440",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 13.058,
+			"pixel": [204, 408],
+			"bg": [38, 41, 20],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1440",
+			"text": "PALVELUT",
+			"contrast": 12.792,
+			"pixel": [78, 239],
+			"bg": [38, 41, 46],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1440",
+			"text": "Rakennuspalvelut",
+			"contrast": 10.297,
+			"pixel": [504, 287],
+			"bg": [54, 56, 60],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1440",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 7.561,
+			"pixel": [586, 393],
+			"bg": [75, 76, 75],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1440",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.836,
+			"pixel": [297, 394],
+			"bg": [106, 105, 97],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1440",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.154,
+			"pixel": [427, 558],
+			"bg": [82, 68, 63],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1025",
+			"text": "REFERENSSIT",
+			"contrast": 15.131,
+			"pixel": [117, 198],
+			"bg": [27, 27, 24],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1025",
+			"text": "Referenssit",
+			"contrast": 11.724,
+			"pixel": [247, 257],
+			"bg": [47, 47, 48],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1025",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 10.659,
+			"pixel": [292, 329],
+			"bg": [52, 54, 54],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1025",
+			"text": "PALVELUT",
+			"contrast": 15.779,
+			"pixel": [66, 173],
+			"bg": [22, 22, 29],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1025",
+			"text": "Rakennuspalvelut",
+			"contrast": 7.305,
+			"pixel": [484, 237],
+			"bg": [94, 73, 71],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1025",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.674,
+			"pixel": [563, 312],
+			"bg": [117, 89, 57],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1025",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 5.155,
+			"pixel": [162, 354],
+			"bg": [102, 101, 89],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1025",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 9.439,
+			"pixel": [222, 458],
+			"bg": [78, 57, 47],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1024",
+			"text": "REFERENSSIT",
+			"contrast": 15.164,
+			"pixel": [117, 198],
+			"bg": [26, 27, 24],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1024",
+			"text": "Referenssit",
+			"contrast": 11.569,
+			"pixel": [247, 257],
+			"bg": [48, 48, 48],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1024",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 11.273,
+			"pixel": [292, 328],
+			"bg": [49, 50, 50],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1024",
+			"text": "PALVELUT",
+			"contrast": 15.779,
+			"pixel": [66, 173],
+			"bg": [22, 22, 29],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1024",
+			"text": "Rakennuspalvelut",
+			"contrast": 7.818,
+			"pixel": [483, 237],
+			"bg": [89, 69, 66],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1024",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.558,
+			"pixel": [563, 312],
+			"bg": [117, 91, 57],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1024",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 5.234,
+			"pixel": [162, 354],
+			"bg": [101, 100, 88],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1024",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.7,
+			"pixel": [390, 462],
+			"bg": [63, 67, 75],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1023",
+			"text": "REFERENSSIT",
+			"contrast": 12.382,
+			"pixel": [119, 182],
+			"bg": [42, 44, 38],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1023",
+			"text": "Referenssit",
+			"contrast": 4.9,
+			"pixel": [236, 247],
+			"bg": [103, 104, 104],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-1023",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 8.002,
+			"pixel": [226, 317],
+			"bg": [69, 75, 47],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1023",
+			"text": "PALVELUT",
+			"contrast": 10.308,
+			"pixel": [36, 158],
+			"bg": [57, 55, 60],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1023",
+			"text": "Rakennuspalvelut",
+			"contrast": 6.169,
+			"pixel": [514, 218],
+			"bg": [85, 89, 96],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-1023",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.998,
+			"pixel": [325, 310],
+			"bg": [90, 91, 87],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-1023",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.755,
+			"pixel": [175, 333],
+			"bg": [124, 123, 107],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-1023",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 7.333,
+			"pixel": [66, 501],
+			"bg": [66, 81, 75],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-900",
+			"text": "REFERENSSIT",
+			"contrast": 12.858,
+			"pixel": [66, 165],
+			"bg": [40, 41, 35],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-900",
+			"text": "Referenssit",
+			"contrast": 4.9,
+			"pixel": [206, 226],
+			"bg": [103, 104, 104],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-900",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 9.339,
+			"pixel": [245, 292],
+			"bg": [59, 63, 64],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-900",
+			"text": "PALVELUT",
+			"contrast": 8.007,
+			"pixel": [44, 146],
+			"bg": [67, 73, 77],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-900",
+			"text": "Rakennuspalvelut",
+			"contrast": 6.516,
+			"pixel": [453, 196],
+			"bg": [79, 86, 94],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-900",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 6.228,
+			"pixel": [298, 279],
+			"bg": [86, 89, 85],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-900",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.792,
+			"pixel": [102, 329],
+			"bg": [122, 122, 114],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-900",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.298,
+			"pixel": [360, 499],
+			"bg": [55, 74, 65],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-768",
+			"text": "REFERENSSIT",
+			"contrast": 13.541,
+			"pixel": [88, 146],
+			"bg": [36, 37, 31],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-768",
+			"text": "Referenssit",
+			"contrast": 7.366,
+			"pixel": [128, 187],
+			"bg": [75, 78, 78],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-768",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 7.746,
+			"pixel": [162, 266],
+			"bg": [72, 77, 46],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-768",
+			"text": "PALVELUT",
+			"contrast": 9.118,
+			"pixel": [34, 122],
+			"bg": [63, 64, 64],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-768",
+			"text": "Rakennuspalvelut",
+			"contrast": 7.141,
+			"pixel": [394, 181],
+			"bg": [96, 75, 64],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-768",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 6.021,
+			"pixel": [423, 254],
+			"bg": [86, 91, 95],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-768",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.716,
+			"pixel": [415, 370],
+			"bg": [126, 123, 112],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-768",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 7.428,
+			"pixel": [385, 497],
+			"bg": [72, 76, 96],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-641",
+			"text": "REFERENSSIT",
+			"contrast": 14.328,
+			"pixel": [119, 126],
+			"bg": [32, 32, 28],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-641",
+			"text": "Referenssit",
+			"contrast": 7.577,
+			"pixel": [101, 169],
+			"bg": [74, 76, 76],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-641",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 6.989,
+			"pixel": [245, 246],
+			"bg": [80, 81, 80],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-641",
+			"text": "PALVELUT",
+			"contrast": 9.884,
+			"pixel": [38, 106],
+			"bg": [64, 57, 57],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-641",
+			"text": "Rakennuspalvelut",
+			"contrast": 6.296,
+			"pixel": [322, 148],
+			"bg": [82, 88, 96],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-641",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 6.015,
+			"pixel": [355, 239],
+			"bg": [83, 92, 94],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-641",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.87,
+			"pixel": [371, 358],
+			"bg": [121, 121, 106],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-641",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 6.798,
+			"pixel": [75, 498],
+			"bg": [90, 81, 73],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-640",
+			"text": "REFERENSSIT",
+			"contrast": 14.328,
+			"pixel": [119, 126],
+			"bg": [32, 32, 28],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-640",
+			"text": "Referenssit",
+			"contrast": 7.698,
+			"pixel": [101, 170],
+			"bg": [73, 75, 75],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-640",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 7.004,
+			"pixel": [245, 246],
+			"bg": [79, 81, 81],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-640",
+			"text": "PALVELUT",
+			"contrast": 9.884,
+			"pixel": [38, 106],
+			"bg": [64, 57, 57],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-640",
+			"text": "Rakennuspalvelut",
+			"contrast": 6.808,
+			"pixel": [322, 149],
+			"bg": [77, 83, 91],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-640",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 6.462,
+			"pixel": [169, 230],
+			"bg": [86, 86, 82],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-640",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.898,
+			"pixel": [371, 358],
+			"bg": [122, 120, 106],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-640",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 6.386,
+			"pixel": [75, 498],
+			"bg": [94, 85, 77],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-639",
+			"text": "REFERENSSIT",
+			"contrast": 13.859,
+			"pixel": [25, 250],
+			"bg": [34, 35, 31],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-639",
+			"text": "Referenssit",
+			"contrast": 10.077,
+			"pixel": [90, 291],
+			"bg": [55, 58, 57],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-639",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 5.542,
+			"pixel": [172, 360],
+			"bg": [95, 96, 94],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-639",
+			"text": "PALVELUT",
+			"contrast": 12.427,
+			"pixel": [25, 233],
+			"bg": [35, 44, 52],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-639",
+			"text": "Rakennuspalvelut",
+			"contrast": 5.921,
+			"pixel": [322, 261],
+			"bg": [87, 92, 97],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-639",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 6.078,
+			"pixel": [225, 364],
+			"bg": [90, 90, 85],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-639",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.859,
+			"pixel": [40, 419],
+			"bg": [127, 119, 111],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-639",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 9.633,
+			"pixel": [34, 576],
+			"bg": [64, 59, 61],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-600",
+			"text": "REFERENSSIT",
+			"contrast": 14.171,
+			"pixel": [22, 233],
+			"bg": [33, 33, 28],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-600",
+			"text": "Referenssit",
+			"contrast": 10.512,
+			"pixel": [88, 279],
+			"bg": [53, 55, 54],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-600",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 5.248,
+			"pixel": [185, 345],
+			"bg": [97, 100, 98],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-600",
+			"text": "PALVELUT",
+			"contrast": 11.195,
+			"pixel": [41, 225],
+			"bg": [44, 52, 50],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-600",
+			"text": "Rakennuspalvelut",
+			"contrast": 6.111,
+			"pixel": [301, 265],
+			"bg": [84, 90, 97],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-600",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.645,
+			"pixel": [260, 333],
+			"bg": [95, 95, 87],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-600",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.859,
+			"pixel": [22, 355],
+			"bg": [122, 121, 106],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-600",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 14.376,
+			"pixel": [22, 537],
+			"bg": [33, 31, 31],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-480",
+			"text": "REFERENSSIT",
+			"contrast": 14.468,
+			"pixel": [93, 194],
+			"bg": [32, 31, 26],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-480",
+			"text": "Referenssit",
+			"contrast": 11.025,
+			"pixel": [70, 236],
+			"bg": [49, 52, 51],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-480",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 5.055,
+			"pixel": [165, 298],
+			"bg": [101, 102, 101],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-480",
+			"text": "PALVELUT",
+			"contrast": 11.687,
+			"pixel": [47, 175],
+			"bg": [43, 48, 52],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-480",
+			"text": "Rakennuspalvelut",
+			"contrast": 5.406,
+			"pixel": [334, 208],
+			"bg": [90, 100, 90],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-480",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.809,
+			"pixel": [186, 283],
+			"bg": [93, 93, 87],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-480",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 4.022,
+			"pixel": [219, 270],
+			"bg": [118, 117, 118],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-480",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 8.049,
+			"pixel": [287, 414],
+			"bg": [68, 70, 95],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-390",
+			"text": "REFERENSSIT",
+			"contrast": 14.559,
+			"pixel": [85, 164],
+			"bg": [30, 31, 24],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-390",
+			"text": "Referenssit",
+			"contrast": 11.197,
+			"pixel": [179, 198],
+			"bg": [50, 51, 43],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-390",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 4.622,
+			"pixel": [140, 260],
+			"bg": [107, 108, 107],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-390",
+			"text": "PALVELUT",
+			"contrast": 10.485,
+			"pixel": [25, 146],
+			"bg": [47, 57, 52],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-390",
+			"text": "Rakennuspalvelut",
+			"contrast": 5.234,
+			"pixel": [269, 190],
+			"bg": [95, 101, 96],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-390",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.815,
+			"pixel": [164, 242],
+			"bg": [93, 93, 86],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-390",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.813,
+			"pixel": [181, 260],
+			"bg": [122, 122, 108],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-390",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 5.4,
+			"pixel": [175, 334],
+			"bg": [112, 94, 81],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-320",
+			"text": "REFERENSSIT",
+			"contrast": 5.12,
+			"pixel": [86, 131],
+			"bg": [101, 101, 99],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-320",
+			"text": "Referenssit",
+			"contrast": 11.187,
+			"pixel": [147, 174],
+			"bg": [50, 51, 44],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "referenssit-320",
+			"text": "Kohdetietoja t\u00e4ydennet\u00e4\u00e4n.",
+			"contrast": 4.617,
+			"pixel": [110, 226],
+			"bg": [107, 108, 108],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-320",
+			"text": "PALVELUT",
+			"contrast": 10.015,
+			"pixel": [59, 124],
+			"bg": [53, 59, 58],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-320",
+			"text": "Rakennuspalvelut",
+			"contrast": 5.461,
+			"pixel": [222, 163],
+			"bg": [92, 99, 85],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "palvelut-320",
+			"text": "Rakentamista, remontteja ja korjauksia sek\u00e4 terasseja ja ulkorakennuksia.",
+			"contrast": 5.677,
+			"pixel": [272, 221],
+			"bg": [94, 94, 95],
+			"threshold": 4.5,
+			"pass_": true
+		},
+		{
+			"capture": "home-320",
+			"text": "Rakennetaan parempaa arkiymp\u00e4rist\u00f6\u00e4",
+			"contrast": 3.832,
+			"pixel": [151, 248],
+			"bg": [124, 121, 107],
+			"threshold": 3,
+			"pass_": true
+		},
+		{
+			"capture": "home-320",
+			"text": "Rakennusty\u00f6t ja remontit Kymenlaaksossa",
+			"contrast": 4.735,
+			"pixel": [151, 334],
+			"bg": [117, 104, 91],
+			"threshold": 4.5,
+			"pass_": true
+		}
+	]
+}

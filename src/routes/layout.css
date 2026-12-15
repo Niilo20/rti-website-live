@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@font-face {
+	font-family: 'Noto Sans';
+	src: url('/fonts/NotoSans-Regular.woff2') format('woff2');
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	src: url('/fonts/NotoSans-Italic.woff2') format('woff2');
+	font-style: italic;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Noto Serif';
+	src: url('/fonts/NotoSerif-Regular.woff2') format('woff2');
+	font-style: normal;
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+/* RTI brand tokens from docs/design/DESIGN.md — Tailwind CSS v4. */
+@theme {
+	--color-rti-background: #ede4d8;
+	--color-rti-surface: #f6efe6;
+	--color-rti-surface-alt: #e4d4bf;
+	--color-rti-dark: #232213;
+	/* Less saturated neutral-warm hero frame candidate; pending owner visual QA. */
+	--color-rti-hero-frame: #181815;
+	--color-rti-olive: #484730;
+	--color-rti-accent: #6c3e53;
+	--color-rti-accent-hover: #563044;
+	--color-rti-accent-active: #432535;
+	--color-rti-text-primary: #302c25;
+	--color-rti-text-secondary: #514b41;
+	--color-rti-text-inverse: #f6efe6;
+	--color-rti-border-subtle: #c7b9aa;
+
+	/* Self-hosted Noto font families. */
+	--font-sans: 'Noto Sans', Arial, sans-serif;
+	--font-serif: 'Noto Serif', Georgia, serif;
+}
+
+@layer base {
+	html {
+		font-family: var(--font-sans);
+		color: var(--color-rti-text-primary);
+		background-color: var(--color-rti-background);
+		/* Leave room for the expanded sticky header and keyboard focus outline. */
+		scroll-padding-block-start: 7rem;
+	}
+
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-serif);
+	}
+}
+
+@layer base {
+	body {
+		margin: 0;
+		/* Keep long Finnish words and addresses readable when text is enlarged. */
+		overflow-wrap: anywhere;
+	}
+	a,
+	button {
+		-webkit-tap-highlight-color: transparent;
+	}
+	a:focus-visible,
+	button:focus-visible {
+		outline: 3px solid var(--color-rti-text-inverse);
+		outline-offset: 5px;
+	}
+	main:focus {
+		outline: none;
+	}
+}
+
+/* Shared inner alignment; outer composition sizing uses utilities at each landmark. */
+@utility content-width {
+	width: min(100% - 40px, 1360px);
+	margin-inline: auto;
+
+	@media (min-width: 40rem) {
+		width: min(100% - 64px, 1360px);
+	}
+	@media (min-width: 64rem) {
+		width: min(100% - 128px, 1360px);
+	}
+}
