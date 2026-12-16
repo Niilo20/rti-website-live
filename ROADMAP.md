@@ -1,17 +1,18 @@
 # RTI Website — Development Roadmap
 
-**Status:** Six pages are implemented and prerendered, including `/saavutettavuusseloste`. The December refinements are merged and the example testimonials have been removed. All six pages retain `noindex`.
+**Status:** Six prerendered pages, including `/saavutettavuusseloste`, are live on Cloudflare Workers Static Assets at `https://rakennusimmonen.fi`. The December refinements are merged and the example testimonials have been removed. All six pages retain `noindex`.
 
-**Current scope:** Cloudflare Workers Static Assets release preparation in [#111](https://github.com/Niilo20/rti-website/issues/111). See the current release gates below.
+**Current scope:** Synchronize Wrangler with the active Cloudflare production Worker and verify the URL settings after an approved deployment.
 
 **Development method:** Codex implementation → pull request → human code review and manual QA → explicit **WOLFY APPROVAL** → merge
 
 ## Release preparation and owner gates
 
-- The repository transfer to [`Niilo20/rti-website`](https://github.com/Niilo20/rti-website) is complete. Mikko owns the repository and Wolfy continues as the authorized developer and technical reviewer.
-- Cloudflare Workers Static Assets is the selected production host for the strict SvelteKit static build. [#111](https://github.com/Niilo20/rti-website/issues/111) adds the branded 404 pages and corrects the References meta description. The [deployment and rollback runbook](README.md#cloudflare-workers-static-assets) covers the build settings, preview protection, handover and hosted checks. Production deployment and enabling indexing each require separate explicit WOLFY approval.
+- Cloudflare Workers Builds uses `main` from Mikko's production repository, [`Niilo20/rti-website-live`](https://github.com/Niilo20/rti-website-live), for the Worker `rti-website-live`. The original development repository [`Niilo20/rti-website`](https://github.com/Niilo20/rti-website) holds historical issues such as [#111](https://github.com/Niilo20/rti-website/issues/111), which introduced the branded 404 pages and corrected the References meta description. Wolfy continues as the authorized developer and technical reviewer.
+- **Owner verified** — Cloudflare nameserver migration is complete and the apex domain is active and connected. Apex HTTPS returns HTTP 200. The Cloudflare Redirect Rule for `www` and Always Use HTTPS each return HTTP 301 and preserve the path and query parameters.
+- **Pending** — Confirm that non-production branch builds cannot deploy to the apex custom domain. After an approved production deployment, verify that public `workers.dev` and preview/version URLs no longer serve the site. The [deployment and rollback runbook](README.md#cloudflare-workers-static-assets) covers build settings, preview isolation and hosted checks. Production deployment and enabling indexing each require separate explicit WOLFY approval.
 - Wolfy confirmed business ID `1618341-1` on 8 December 2026. [PR #110](https://github.com/Niilo20/rti-website/pull/110) removed the example testimonials. Font provenance and license verification are complete in [#79](https://github.com/Niilo20/rti-website/issues/79), and the [font record](static/fonts/README.md) documents the bundled OFL notices. [#78](https://github.com/Niilo20/rti-website/issues/78) still tracks Mikko and Wolfy's final approval of copy, service area, contact details and photo publication rights.
-- [#83](https://github.com/Niilo20/rti-website/issues/83) and [#84](https://github.com/Niilo20/rti-website/issues/84) retain hosted HTTPS, redirect, canonical, 404, sitemap, robots and social preview verification. The accessibility statement stays out of the five-entry sitemap pending the final indexing decision in [#86](https://github.com/Niilo20/rti-website/issues/86), which also retains final wording and feedback-channel approval.
+- [#83](https://github.com/Niilo20/rti-website/issues/83) and [#84](https://github.com/Niilo20/rti-website/issues/84) retain hosted canonical, slash and `.html` redirect, 404, sitemap, robots and social preview verification. The accessibility statement stays out of the five-entry sitemap pending the final indexing decision in [#86](https://github.com/Niilo20/rti-website/issues/86), which also retains final wording and feedback-channel approval.
 - [#33](https://github.com/Niilo20/rti-website/issues/33) tracks final Palvelut and Referenssit integration QA. [#85](https://github.com/Niilo20/rti-website/issues/85) tracks performance measurement. Record owner browser/device, keyboard and contact-action QA before public release.
 
 ## Purpose
