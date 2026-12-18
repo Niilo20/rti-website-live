@@ -45,7 +45,7 @@
 		>
 			<div class="w-full lg:max-w-165">
 				<h1
-					class="max-w-[20ch] text-[clamp(27px,7.7vw,40px)] leading-[1.2] font-bold tracking-tight sm:max-w-[23ch] sm:text-[clamp(40px,5.5vw,60px)] lg:max-w-[15ch] lg:text-[clamp(52px,4.5vw,68px)] lg:leading-[1.12]"
+					class="hero-copy max-w-[20ch] text-[clamp(27px,7.7vw,40px)] leading-[1.2] font-bold tracking-tight sm:max-w-[23ch] sm:text-[clamp(40px,5.5vw,60px)] lg:max-w-[15ch] lg:text-[clamp(52px,4.5vw,68px)] lg:leading-[1.12]"
 					id="hero-heading"
 				>
 					Rakennetaan parempaa arkiympäristöä
@@ -55,7 +55,7 @@
 					aria-hidden="true"
 				></div>
 				<p
-					class="max-w-[56ch] text-sm leading-[1.65] text-shadow-sm/70 sm:text-lg lg:max-w-[55ch] lg:text-xl"
+					class="hero-copy max-w-[56ch] text-sm leading-[1.65] sm:text-lg lg:max-w-[55ch] lg:text-xl"
 				>
 					Teen kaikenkokoisia rakennus- ja remonttitöitä koteihin, mökeille sekä yrityksille
 					Kymenlaakson alueella.
@@ -86,6 +86,11 @@
 </div>
 
 <style>
+	.hero-copy {
+		text-shadow:
+			0 0 2px rgb(0 0 0 / 90%),
+			0 1px 4px rgb(0 0 0 / 85%);
+	}
 	.hero::before {
 		content: '';
 		position: absolute;
@@ -98,6 +103,11 @@
 		.hero::before {
 			/* Protect the text on the left while keeping the terrace lighting visible. */
 			background: linear-gradient(90deg, rgb(0 0 0 / 65%), rgb(0 0 0 / 45%) 45%, rgb(0 0 0 / 8%));
+		}
+	}
+	@media (64rem <= width < 80rem) {
+		.hero::before {
+			background: linear-gradient(90deg, rgb(0 0 0 / 65%), rgb(0 0 0 / 53%) 62%, rgb(0 0 0 / 8%));
 		}
 	}
 </style>
