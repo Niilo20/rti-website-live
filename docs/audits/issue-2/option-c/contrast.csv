@@ -1,0 +1,151 @@
+viewport,tag,text,threshold,minimum,p1,below,samples
+home-1023,H1,Rakennetaan parempaa,3,5.69,8.393,0,5715
+home-1023,P,Teen kaikenkokoisia ,4.5,4.808,8.239,0,3741
+home-1024,H1,Rakennetaan parempaa,3,7.925,10.78,0,5272
+home-1024,P,Teen kaikenkokoisia ,4.5,5.805,10.145,0,4306
+home-1025,H1,Rakennetaan parempaa,3,7.917,10.79,0,5274
+home-1025,P,Teen kaikenkokoisia ,4.5,5.8,10.094,0,4305
+home-1080,H1,Rakennetaan parempaa,3,8.672,10.976,0,5272
+home-1080,P,Teen kaikenkokoisia ,4.5,6.524,10.755,0,4312
+home-1100,H1,Rakennetaan parempaa,3,8.459,11.075,0,5275
+home-1100,P,Teen kaikenkokoisia ,4.5,6.317,10.492,0,4313
+home-1152,H1,Rakennetaan parempaa,3,7.679,10.621,0,5276
+home-1152,P,Teen kaikenkokoisia ,4.5,6.035,9.867,0,4310
+home-1200,H1,Rakennetaan parempaa,3,7.653,11.267,0,5476
+home-1200,P,Teen kaikenkokoisia ,4.5,5.582,9.678,0,4317
+home-1279,H1,Rakennetaan parempaa,3,7.999,11.536,0,5845
+home-1279,P,Teen kaikenkokoisia ,4.5,8.548,11.536,0,4306
+home-1280,H1,Rakennetaan parempaa,3,6.934,10.193,0,5858
+home-1280,P,Teen kaikenkokoisia ,4.5,6.136,9.402,0,4315
+home-1281,H1,Rakennetaan parempaa,3,7.052,10.271,0,5863
+home-1281,P,Teen kaikenkokoisia ,4.5,6.24,9.484,0,4314
+home-1440,H1,Rakennetaan parempaa,3,6.728,9.955,0,6656
+home-1440,P,Teen kaikenkokoisia ,4.5,7.994,10.843,0,4304
+home-1535,H1,Rakennetaan parempaa,3,6.638,10.204,0,6906
+home-1535,P,Teen kaikenkokoisia ,4.5,8.122,11.088,0,4279
+home-1536,H1,Rakennetaan parempaa,3,7.18,10.596,0,6911
+home-1536,P,Teen kaikenkokoisia ,4.5,8.595,11.282,0,4303
+home-1920,H1,Rakennetaan parempaa,3,6.361,9.094,0,6909
+home-1920,P,Teen kaikenkokoisia ,4.5,9.344,11.408,0,4308
+home-2400,H1,Rakennetaan parempaa,3,6.663,8.567,0,6912
+home-2400,P,Teen kaikenkokoisia ,4.5,8.609,11.593,0,4311
+home-2560,H1,Rakennetaan parempaa,3,6.663,8.567,0,6912
+home-2560,P,Teen kaikenkokoisia ,4.5,8.609,11.593,0,4311
+home-320,H1,Rakennetaan parempaa,3,6.945,9.225,0,2487
+home-320,P,Teen kaikenkokoisia ,4.5,5.834,7.321,0,2463
+home-3440,H1,Rakennetaan parempaa,3,6.663,8.573,0,6912
+home-3440,P,Teen kaikenkokoisia ,4.5,8.599,11.593,0,4311
+home-375,H1,Rakennetaan parempaa,3,5.659,10.618,0,2690
+home-375,P,Teen kaikenkokoisia ,4.5,7.873,8.995,0,2468
+home-390,H1,Rakennetaan parempaa,3,5.852,10.421,0,2910
+home-390,P,Teen kaikenkokoisia ,4.5,4.599,8.696,0,2465
+home-414,H1,Rakennetaan parempaa,3,5.181,6.821,0,3085
+home-414,P,Teen kaikenkokoisia ,4.5,6.728,7.838,0,2459
+home-480,H1,Rakennetaan parempaa,3,5.382,7.039,0,3631
+home-480,P,Teen kaikenkokoisia ,4.5,5.793,7.826,0,2456
+home-600,H1,Rakennetaan parempaa,3,4.816,6.603,0,3925
+home-600,P,Teen kaikenkokoisia ,4.5,9.204,13.49,0,2451
+home-639,H1,Rakennetaan parempaa,3,4.708,8.37,0,3928
+home-639,P,Teen kaikenkokoisia ,4.5,10.909,14.795,0,2451
+home-640,H1,Rakennetaan parempaa,3,6.101,8.873,0,3935
+home-640,P,Teen kaikenkokoisia ,4.5,5.829,8.935,0,3744
+home-641,H1,Rakennetaan parempaa,3,6.119,8.97,0,3934
+home-641,P,Teen kaikenkokoisia ,4.5,6.068,8.94,0,3743
+home-767,H1,Rakennetaan parempaa,3,4.874,6.901,0,4183
+home-767,P,Teen kaikenkokoisia ,4.5,5.36,8.527,0,3743
+home-768,H1,Rakennetaan parempaa,3,4.879,6.638,0,4181
+home-768,P,Teen kaikenkokoisia ,4.5,5.295,8.378,0,3742
+home-769,H1,Rakennetaan parempaa,3,4.879,7.105,0,4186
+home-769,P,Teen kaikenkokoisia ,4.5,5.16,8.35,0,3741
+home-900,H1,Rakennetaan parempaa,3,5.241,8.405,0,4971
+home-900,P,Teen kaikenkokoisia ,4.5,4.98,8.286,0,3743
+references-1023,P,REFERENSSIT,4.5,13.874,14.543,0,461
+references-1023,H1,Työn jälkiä vuosien ,3,10.626,13.18,0,3934
+references-1023,P,Rakennusalan vuosiky,4.5,5.894,10.278,0,6461
+references-1024,P,REFERENSSIT,4.5,15.772,16.634,0,461
+references-1024,H1,Työn jälkiä vuosien ,3,11.722,14.049,0,3307
+references-1024,P,Rakennusalan vuosiky,4.5,4.756,6.755,0,7456
+references-1025,P,REFERENSSIT,4.5,15.764,16.579,0,461
+references-1025,H1,Työn jälkiä vuosien ,3,12.377,14.172,0,3307
+references-1025,P,Rakennusalan vuosiky,4.5,4.756,6.787,0,7456
+references-1080,P,REFERENSSIT,4.5,16.938,17.056,0,461
+references-1080,H1,Työn jälkiä vuosien ,3,13.53,14.373,0,3325
+references-1080,P,Rakennusalan vuosiky,4.5,4.863,7.467,0,7448
+references-1100,P,REFERENSSIT,4.5,16.938,17.052,0,461
+references-1100,H1,Työn jälkiä vuosien ,3,13.44,14.191,0,3307
+references-1100,P,Rakennusalan vuosiky,4.5,4.941,9.158,0,7446
+references-1152,P,REFERENSSIT,4.5,16.938,16.96,0,461
+references-1152,H1,Työn jälkiä vuosien ,3,13.094,14.286,0,3307
+references-1152,P,Rakennusalan vuosiky,4.5,10.593,13.022,0,7446
+references-1200,P,REFERENSSIT,4.5,16.705,16.842,0,461
+references-1200,H1,Työn jälkiä vuosien ,3,13.436,14.312,0,3307
+references-1200,P,Rakennusalan vuosiky,4.5,10.764,13.178,0,7448
+references-1279,P,REFERENSSIT,4.5,15.614,16.457,0,461
+references-1279,H1,Työn jälkiä vuosien ,3,13.812,14.972,0,3577
+references-1279,P,Rakennusalan vuosiky,4.5,8.163,12.494,0,7446
+references-1280,P,REFERENSSIT,4.5,15.572,16.464,0,461
+references-1280,H1,Työn jälkiä vuosien ,3,13.847,14.681,0,3584
+references-1280,P,Rakennusalan vuosiky,4.5,7.335,12.289,0,7445
+references-1281,P,REFERENSSIT,4.5,15.572,16.389,0,461
+references-1281,H1,Työn jälkiä vuosien ,3,13.847,14.659,0,3567
+references-1281,P,Rakennusalan vuosiky,4.5,7.302,12.289,0,7445
+references-1440,P,REFERENSSIT,4.5,16.945,17.059,0,461
+references-1440,H1,Työn jälkiä vuosien ,3,13.643,14.938,0,4054
+references-1440,P,Rakennusalan vuosiky,4.5,12.241,13.294,0,7446
+references-1535,P,REFERENSSIT,4.5,17.059,17.148,0,441
+references-1535,H1,Työn jälkiä vuosien ,3,13.507,14.648,0,4259
+references-1535,P,Rakennusalan vuosiky,4.5,11.075,13.472,0,7469
+references-1536,P,REFERENSSIT,4.5,17.052,17.12,0,461
+references-1536,H1,Työn jälkiä vuosien ,3,13.52,14.529,0,4270
+references-1536,P,Rakennusalan vuosiky,4.5,11.239,13.442,0,7446
+references-1920,P,REFERENSSIT,4.5,16.578,16.711,0,461
+references-1920,H1,Työn jälkiä vuosien ,3,11.109,14.351,0,4271
+references-1920,P,Rakennusalan vuosiky,4.5,9.97,12.712,0,7455
+references-2400,P,REFERENSSIT,4.5,16.827,16.945,0,461
+references-2400,H1,Työn jälkiä vuosien ,3,12.63,14.765,0,4270
+references-2400,P,Rakennusalan vuosiky,4.5,10.581,12.665,0,7445
+references-2560,P,REFERENSSIT,4.5,16.827,16.945,0,461
+references-2560,H1,Työn jälkiä vuosien ,3,12.63,14.765,0,4270
+references-2560,P,Rakennusalan vuosiky,4.5,10.581,12.67,0,7445
+references-320,P,REFERENSSIT,4.5,9.91,11.604,0,376
+references-320,H1,Työn jälkiä vuosien ,3,7.986,9.001,0,1866
+references-320,P,Rakennusalan vuosiky,4.5,7.57,9.175,0,4260
+references-3440,P,REFERENSSIT,4.5,16.827,16.945,0,461
+references-3440,H1,Työn jälkiä vuosien ,3,12.63,14.765,0,4270
+references-3440,P,Rakennusalan vuosiky,4.5,10.581,12.665,0,7445
+references-375,P,REFERENSSIT,4.5,11.621,12.444,0,376
+references-375,H1,Työn jälkiä vuosien ,3,7.916,9.425,0,1898
+references-375,P,Rakennusalan vuosiky,4.5,7.681,9.594,0,4264
+references-390,P,REFERENSSIT,4.5,11.681,12.253,0,376
+references-390,H1,Työn jälkiä vuosien ,3,7.951,9.506,0,2049
+references-390,P,Rakennusalan vuosiky,4.5,7.536,9.552,0,4265
+references-414,P,REFERENSSIT,4.5,12.003,12.609,0,376
+references-414,H1,Työn jälkiä vuosien ,3,8.355,9.571,0,2188
+references-414,P,Rakennusalan vuosiky,4.5,7.244,9.563,0,4267
+references-480,P,REFERENSSIT,4.5,11.681,12.568,0,376
+references-480,H1,Työn jälkiä vuosien ,3,8.818,9.572,0,2540
+references-480,P,Rakennusalan vuosiky,4.5,7.892,9.12,0,4257
+references-600,P,REFERENSSIT,4.5,8.829,9.588,0,376
+references-600,H1,Työn jälkiä vuosien ,3,4.72,8.516,0,2730
+references-600,P,Rakennusalan vuosiky,4.5,7.294,8.848,0,4265
+references-639,P,REFERENSSIT,4.5,14.915,15.666,0,376
+references-639,H1,Työn jälkiä vuosien ,3,6.194,11.202,0,2729
+references-639,P,Rakennusalan vuosiky,4.5,6.66,9.188,0,4259
+references-640,P,REFERENSSIT,4.5,12.594,13.229,0,461
+references-640,H1,Työn jälkiä vuosien ,3,5.272,12.194,0,2730
+references-640,P,Rakennusalan vuosiky,4.5,5.126,6.085,0,6477
+references-641,P,REFERENSSIT,4.5,12.594,13.191,0,461
+references-641,H1,Työn jälkiä vuosien ,3,6.045,12.206,0,2730
+references-641,P,Rakennusalan vuosiky,4.5,5.065,6.105,0,6476
+references-767,P,REFERENSSIT,4.5,10.877,13.262,0,461
+references-767,H1,Työn jälkiä vuosien ,3,5.69,11.807,0,2912
+references-767,P,Rakennusalan vuosiky,4.5,5.108,6.207,0,6480
+references-768,P,REFERENSSIT,4.5,11.226,13.272,0,461
+references-768,H1,Työn jälkiä vuosien ,3,6.72,12.285,0,2921
+references-768,P,Rakennusalan vuosiky,4.5,5.164,6.26,0,6478
+references-769,P,REFERENSSIT,4.5,11.438,13.223,0,461
+references-769,H1,Työn jälkiä vuosien ,3,6.818,12.537,0,2921
+references-769,P,Rakennusalan vuosiky,4.5,5.221,6.282,0,6474
+references-900,P,REFERENSSIT,4.5,14.524,16.27,0,461
+references-900,H1,Työn jälkiä vuosien ,3,10.933,13.34,0,3432
+references-900,P,Rakennusalan vuosiky,4.5,5.137,7.035,0,6466
