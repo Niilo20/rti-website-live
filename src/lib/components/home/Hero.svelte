@@ -92,12 +92,18 @@
 		inset: 0;
 		z-index: -1;
 		/* Keep the upper photo light while protecting the lower mobile/tablet copy. */
-		background: linear-gradient(to bottom, rgb(0 0 0 / 40%), rgb(0 0 0 / 49%) 45%);
+		background: linear-gradient(to bottom, rgb(0 0 0 / 40%), rgb(0 0 0 / 58%) 45%);
 	}
 	@media (min-width: 64rem) {
 		.hero::before {
 			/* Protect the text on the left while keeping the terrace lighting visible. */
 			background: linear-gradient(90deg, rgb(0 0 0 / 65%), rgb(0 0 0 / 45%) 45%, rgb(0 0 0 / 8%));
+		}
+	}
+	@media (64rem <= width < 80rem) {
+		.hero::before {
+			/* The desktop copy still covers much of the photo just above 64rem. */
+			background: linear-gradient(90deg, rgb(0 0 0 / 65%), rgb(0 0 0 / 59%) 62%, rgb(0 0 0 / 8%));
 		}
 	}
 </style>

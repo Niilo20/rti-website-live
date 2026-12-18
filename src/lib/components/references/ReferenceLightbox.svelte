@@ -5,6 +5,8 @@
 	let dialog: HTMLDialogElement;
 	let panel: HTMLDivElement | undefined = $state();
 	let closeButton: HTMLButtonElement | undefined = $state();
+	let previousButton: HTMLButtonElement | undefined = $state();
+	let nextButton: HTMLButtonElement | undefined = $state();
 	let reference: Reference | null = $state(null);
 	let imageIndex = $state(0);
 	let origin: HTMLButtonElement | null = null;
@@ -54,6 +56,24 @@
 		backdropPointerDown = false;
 	}
 
+	function navigate(direction: -1 | 1) {
+		if (!reference) return;
+		const lastIndex = reference.images.length - 1;
+		const targetIndex = imageIndex + direction;
+		if (targetIndex < 0 || targetIndex > lastIndex) return;
+
+		const movingBack = direction === -1;
+		const boundary = movingBack ? 0 : lastIndex;
+		const activeButton = movingBack ? previousButton : nextButton;
+		if (targetIndex === boundary && document.activeElement === activeButton) {
+			const oppositeButton = movingBack ? nextButton : previousButton;
+			// Move focus before the current control becomes disabled.
+			const focusTarget = oppositeButton && !oppositeButton.disabled ? oppositeButton : closeButton;
+			focusTarget?.focus({ preventScroll: true });
+		}
+		imageIndex = targetIndex;
+	}
+
 	function handleKeydown(event: KeyboardEvent) {
 		if (!reference) return;
 		if (event.key === 'Tab') {
@@ -74,10 +94,10 @@
 		}
 		if (event.key === 'ArrowLeft' && imageIndex > 0) {
 			event.preventDefault();
-			imageIndex -= 1;
+			navigate(-1);
 		} else if (event.key === 'ArrowRight' && imageIndex < reference.images.length - 1) {
 			event.preventDefault();
-			imageIndex += 1;
+			navigate(1);
 		}
 	}
 </script>
@@ -135,8 +155,9 @@
 				</figure>
 				<div class="grid grid-cols-[1fr_auto_1fr] items-center gap-4">
 					<button
+						bind:this={previousButton}
 						type="button"
-						onclick={() => (imageIndex -= 1)}
+						onclick={() => navigate(-1)}
 						disabled={imageIndex === 0}
 						aria-label="Edellinen kuva"
 						class="group flex size-11 items-center justify-center justify-self-start rounded-md border border-transparent transition-colors duration-200 ease-in-out focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-neutral-100 enabled:hover:border-neutral-100/50 disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none"
@@ -160,8 +181,9 @@
 						{imageIndex + 1} / {reference.images.length}
 					</p>
 					<button
+						bind:this={nextButton}
 						type="button"
-						onclick={() => (imageIndex += 1)}
+						onclick={() => navigate(1)}
 						disabled={imageIndex === reference.images.length - 1}
 						aria-label="Seuraava kuva"
 						class="group flex size-11 items-center justify-center justify-self-end rounded-md border border-transparent transition-colors duration-200 ease-in-out focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-neutral-100 enabled:hover:border-neutral-100/50 disabled:cursor-not-allowed disabled:opacity-40 motion-reduce:transition-none"

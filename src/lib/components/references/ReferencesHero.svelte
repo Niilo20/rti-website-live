@@ -69,7 +69,13 @@
 		position: absolute;
 		inset: 0;
 		z-index: 0;
-		background: linear-gradient(90deg, rgb(0 0 0 / 68%), rgb(0 0 0 / 40%) 70%, rgb(0 0 0 / 25%));
+		/* Keep the copy backed before fading into the right edge. */
+		background: linear-gradient(90deg, rgb(0 0 0 / 68%), rgb(0 0 0 / 55%) 90%, rgb(0 0 0 / 25%));
+	}
+	@media (min-width: 40rem) {
+		.references-hero::before {
+			background: linear-gradient(90deg, rgb(0 0 0 / 68%), rgb(0 0 0 / 60%) 88%, rgb(0 0 0 / 25%));
+		}
 	}
 	@media (min-width: 64rem) {
 		.references-hero::before {
@@ -78,6 +84,17 @@
 				rgb(0 0 0 / 82%),
 				rgb(0 0 0 / 70%) 40%,
 				rgb(0 0 0 / 38%) 70%,
+				rgb(0 0 0 / 5%)
+			);
+		}
+	}
+	@media (64rem <= width < 80rem) {
+		.references-hero::before {
+			background: linear-gradient(
+				90deg,
+				rgb(0 0 0 / 82%),
+				rgb(0 0 0 / 70%) 40%,
+				rgb(0 0 0 / 61%) 66%,
 				rgb(0 0 0 / 5%)
 			);
 		}
