@@ -4,10 +4,6 @@
 	import ReferenceSections from '#lib/components/references/ReferenceSections.svelte';
 </script>
 
-<svelte:head>
-	<meta name="robots" content="noindex" />
-</svelte:head>
-
 <PageMetadata
 	title="Referenssit – Rakennustyö Immonen"
 	description="Tutustu Rakennustyö Immosen toteuttamiin rakennus- ja remonttikohteisiin, terasseihin, ulkorakennuksiin ja saunoihin."

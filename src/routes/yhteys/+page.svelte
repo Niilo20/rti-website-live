@@ -3,10 +3,6 @@
 	import ContactSection from '#lib/components/yhteys/ContactSection.svelte';
 </script>
 
-<svelte:head>
-	<meta name="robots" content="noindex" />
-</svelte:head>
-
 <PageMetadata
 	title="Ota yhteyttä – Rakennustyö Immonen"
 	description="Ota yhteyttä Mikko Immoseen puhelimitse tai sähköpostitse. Rakennustyö Immonen."
