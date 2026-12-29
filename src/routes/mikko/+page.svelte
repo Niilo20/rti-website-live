@@ -2,10 +2,6 @@
 	import PageMetadata from '#lib/components/shared/PageMetadata.svelte';
 </script>
 
-<svelte:head>
-	<meta name="robots" content="noindex" />
-</svelte:head>
-
 <PageMetadata
 	title="Mikko Immonen – Rakennustyö Immonen"
 	description="Mikko Immonen on työskennellyt rakennusalalla 1980-luvulta lähtien ja yrittäjänä vuodesta 2000."

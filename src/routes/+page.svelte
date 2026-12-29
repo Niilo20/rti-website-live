@@ -6,11 +6,6 @@
 	import ContactInvitation from '#lib/components/shared/ContactInvitation.svelte';
 </script>
 
-<svelte:head>
-	<!-- Development content: remove noindex only after publication approval and resolution of blockers. -->
-	<meta name="robots" content="noindex" />
-</svelte:head>
-
 <PageMetadata
 	title="Rakennustyö Immonen – remontit ja rakennustyöt Kotkan seudulla"
 	description="Remontit ja rakennustyöt Kotkan seudulla – luotettavasti ja ammattitaidolla. Rakennustyö Immonen."

@@ -5,10 +5,6 @@
 	import ContactInvitation from '#lib/components/shared/ContactInvitation.svelte';
 </script>
 
-<svelte:head>
-	<meta name="robots" content="noindex" />
-</svelte:head>
-
 <PageMetadata
 	title="Palvelut – Rakennustyö Immonen"
 	description="Rakennustyö Immosen palvelualueet: rakentaminen, remontit, korjaukset sekä terassit ja ulkorakennukset."
